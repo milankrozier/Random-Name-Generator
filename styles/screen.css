@@ -1,50 +1,49 @@
 body {
-    font-family: Helvetica, sans-serif;
-    color: #EAE8FF;
-    background: #2D3142;
-    padding: 0 40px;
-    text-align: center;
+  font-family: 'Poppins', sans-serif;
 }
 
-nav {
-    margin: 40px auto 0 auto;
-    width: 250px;
-    border-radius: 50px;
-    background: #212431;
+.main-bg {
+  background: linear-gradient(135deg, #ff4da6, #ff99cc);
+  min-height: 100vh;
 }
 
-nav ul {
-    display: flex;
-    justify-content: space-evenly;
-    margin: 0;
-    padding: 0;
+.card {
+  background-color: #ffffff;
+  border-radius: 20px;
+  padding: 20px;
 }
 
-nav ul li {
-    list-style-type: none;
-    margin: 0;
+.card-header {
+  background-color: transparent;
+  border-bottom: none;
 }
 
-nav ul li a {
-    display: inline-block;
-    padding: 20px;
-    color: #EAE8FF;
-    text-decoration: none;
-    font-size: 1.2em;
+.card-header h1 {
+  color: #ff4da6;
+  font-weight: 700;
 }
 
-h1 {
-    font-size: 8em;
-    letter-spacing: -2px;
+#random-name {
+  font-size: 3.5rem;
+  font-weight: 700;
+  color: #ff4da6;
+  margin-bottom: 20px;
 }
 
-h1 strong {
-    background: rgb(34,193,195);
-    background: linear-gradient(45deg, rgba(34,193,195,1) 0%, rgba(253,187,45,1) 100%);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
+.sub-text {
+  color: #555;
+  font-size: 1rem;
 }
 
-img.about {
-    opacity: 0.5;
+.btn-primary {
+  background-color: #ff4da6;
+  border: none;
+  border-radius: 30px;
+  padding: 15px;
+  font-size: 1.3rem;
+  font-weight: 600;
+}
+
+.btn-primary:hover {
+  background-color: #e60073;
 }
